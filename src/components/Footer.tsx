@@ -32,7 +32,7 @@ const Footer: React.FC = () => {
           <p>&copy; {new Date().getFullYear()} AMG Publicidad Integral. Todos los derechos reservados.</p>
           <div className="flex space-x-4 mt-4 md:mt-0">
             {/* Redes sociales (placeholders) */}
-            <a href="#" className="hover:text-white transition-colors">Facebook</a>
+            <a href="https://www.facebook.com/amgpublicidadintegral/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Facebook</a>
             <a href="#" className="hover:text-white transition-colors">Instagram</a>
             <a href="#" className="hover:text-white transition-colors">LinkedIn</a>
           </div>
